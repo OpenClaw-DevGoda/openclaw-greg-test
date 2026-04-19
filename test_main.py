@@ -1,0 +1,14 @@
+import pytest
+from main import add, subtract, greet
+
+def test_add():
+    assert add(2, 3) == 5
+    assert add(-1, 1) == 0
+
+def test_subtract():
+    assert subtract(5, 3) == 2
+    assert subtract(0, 1) == -1
+
+def test_greet():
+    assert greet("World") == "Hello, World!"
+    assert "Alice" in greet("Alice")
